@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  img,
+  svg {
+    @apply h-full;
+    @apply w-full;
+    @apply object-contain;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4;
+    @apply py-2;
+    @apply rounded;
+  }
+
+  .btn-default {
+    @apply bg-gray-200;
+    @apply hover:bg-gray-300;
+    @apply focus-visible:bg-gray-300;
+    @apply active:bg-gray-350;
+    @apply dark:bg-slate-800;
+    @apply dark:hover:bg-slate-700;
+    @apply dark:focus-visible:bg-slate-700;
+    @apply dark:active:bg-slate-600;
+    @apply transition-colors;
+    @apply duration-150;
+  }
+
+  .btn-blue {
+    @apply text-white;
+    @apply bg-blue-500;
+    @apply hover:bg-blue-600;
+    @apply focus-visible:bg-blue-600;
+    @apply active:bg-blue-700;
+    @apply transition-colors;
+    @apply duration-150;
+  }
+
+  .btn-icon {
+    @apply p-2;
+    @apply rounded-full;
+    @apply bg-black;
+    @apply bg-opacity-0;
+    @apply hover:bg-opacity-5;
+    @apply focus-visible:bg-opacity-5;
+    @apply active:bg-opacity-10;
+    @apply dark:bg-white;
+    @apply dark:bg-opacity-0;
+    @apply dark:hover:bg-opacity-5;
+    @apply dark:focus-visible:bg-opacity-5;
+    @apply dark:active:bg-opacity-10;
+    @apply transition-all;
+    @apply duration-100;
+  }
+
+  .link {
+    @apply text-blue-700;
+    @apply dark:text-blue-500;
+    @apply font-semibold;
+    @apply hover:underline;
+    @apply focus-visible:underline;
+    @apply visited:text-violet-800;
+    @apply visited:dark:text-violet-500;
+  }
+
+  .loading-spinner {
+    @apply inline-block;
+    @apply w-full;
+    @apply h-full;
+    @apply border-[3px];
+    @apply border-blue-600/30;
+    @apply dark:border-gray-200/30;
+    @apply border-t-blue-600;
+    @apply dark:border-t-gray-200;
+    @apply rounded-full;
+    @apply animate-loading-spin;
+  }
+}
